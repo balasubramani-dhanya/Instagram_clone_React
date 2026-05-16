@@ -1,0 +1,327 @@
+/* ------------- side bar ----------- */
+
+.logo_text{
+  width: 150px;
+}
+.txt-primary{
+  font-family: var(--font-primary);
+  color: var(--color-text-primary);  
+}
+.side{
+  width: 170px;
+  border-radius: 6px;
+  padding: 6px 0px 6px 7px;
+  transition: all 0.3s ease-in-out;
+  &:hover{
+    background-color: #e2e2e2;
+  }
+}
+.txt-secondary{
+  color: var(--color-text-secondary);
+}
+.bi{
+  font-size: 20px;
+}
+
+/* ---------- story page ---------- */
+
+.story-bar {
+  scrollbar-width: none;
+}
+.story-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.story-item {
+  cursor: pointer;
+  min-width: 70px;
+}
+
+.story-pro {
+  width: 80px;
+  height: 80px;
+  padding: 2px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #feda75, #d62976, #962fbf);
+}
+
+.story-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+.story-modal {
+  background: rgba(0, 0, 0, 0.9);
+  animation: fadeIn 0.3s ease;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Add post */
+
+/* Add Post Section */
+.add-post {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 12px;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input Field */
+.add-post input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.add-post input:focus {
+  border-color: #0095f6;
+}
+
+/* Post Button */
+.add-post button {
+  background: #0095f6;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.add-post button:hover {
+  background: #0077cc;
+}
+
+/* ----------- suggestion ------------- */
+
+
+.suggestion-container {
+  width: 100%;
+  max-width: 320px;
+  padding: 20px 15px;
+  background-color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.suggestion-title {
+  color: #8e8e8e;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.suggestion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.suggestion-user {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.suggestion-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.suggestion-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggestion-user-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.suggestion-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  cursor: pointer;
+}
+
+.suggestion-bio {
+  font-size: 12px;
+  color: #8e8e8e;
+}
+
+.follow-btn {
+  border: none;
+  background: none;
+  color: #0095f6;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.follow-btn:hover {
+  color: #00376b;
+}
+
+
+/* --------------- Post page ------------------ */
+
+.container {
+  max-width: 470px;
+  margin: 40px auto;
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.card-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card-header span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-body {
+  padding: 10px 14px;
+}
+
+.card-body img {
+  width: 100%;
+  height: 300px;          
+  object-fit: cover;      
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.card-body p {
+  margin: 10px 0;
+  color: #444;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.card-body button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+
+.card-body button i {
+  font-size: 18px;
+
+}
+
+.post-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.left-actions {
+  display: flex;
+  gap: 14px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon-btn i {
+  font-size: 24px;
+  color: black;
+  transition: 0.2s;
+}
+
+.icon-btn i.liked {
+  color: red;
+}
+
+.icon-btn span {
+  font-size: 15px;
+}
+
+.icon-btn i:hover {
+  opacity: 0.6;
+}
+
+
+.caption {
+  font-size: 14px;
+  color: #111;
+  line-height: 1.4;
+}
+
+

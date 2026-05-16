@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-bg: #fafafa;
+  --color-card: #ffffff;
+  --color-text-primary: #262626;
+  --color-text-secondary: #8e8e8e;
+  --color-border: #dbdbdb;
+  --color-accent: #0095f6;
+  --color-accent-hover: #1877f2;
+  --color-danger: #ed4956;
+
+  --font-primary: 'Inter', sans-serif;
+}
+
+.dark {
+  --color-bg: #121212;
+  --color-card: #1e1e1e;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a8a8a8;
+  --color-border: #2a2a2a;
+  --color-accent: #0095f6;
+  --color-accent-hover: #1877f2;
+  --color-danger: #ff4d4f;
+}
+
+
+
+
+

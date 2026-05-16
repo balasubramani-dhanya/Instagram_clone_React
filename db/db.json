@@ -1,0 +1,188 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "bio": "Travel ✈️ | Food 🍔",
+      "followers": [
+        "u2"
+      ],
+      "following": [
+        "u2",
+        "u3"
+      ],
+      "createdAt": "2026-01-01T10:00:00Z"
+    },
+    {
+      "id": "u2",
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "profilePic": "https://i.pravatar.cc/150?img=2",
+      "bio": "Photographer 📸",
+      "followers": [
+        "u1"
+      ],
+      "following": [
+        "u1"
+      ],
+      "createdAt": "2026-01-02T12:00:00Z"
+    },
+    {
+      "id": "u3",
+      "username": "ds_jewells",
+      "email": "dsjewels@example.com",
+      "profilePic": "https://i.pravatar.cc/150?img=3",
+      "bio": "Photographer 📸",
+      "followers": [
+        "u1"
+      ],
+      "following": [
+        "u1"
+      ],
+      "createdAt": "2026-01-02T12:00:00Z"
+    },
+    {
+      "id": "u4",
+      "username": "alex_raj",
+      "email": "alex@example.com",
+      "profilePic": "https://i.pravatar.cc/150?img=4",
+      "bio": "Coder 💻",
+      "followers": [],
+      "following": [],
+      "createdAt": "2026-01-03T15:30:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "userId": "u1",
+      "imageUrl": "https://picsum.photos/500?random=1",
+      "caption": "Sunset vibes 🌅",
+      "likes": 6,
+      "createdAt": "2026-02-01T18:00:00Z",
+      "liked": true
+    },
+    {
+      "id": "p2",
+      "userId": "u2",
+      "imageUrl": "https://picsum.photos/500?random=2",
+      "caption": "Street photography 📸",
+      "likes": 3,
+      "createdAt": "2026-02-02T14:20:00Z",
+      "liked": true
+    },
+    {
+      "id": "baaf",
+      "username": "angel_devil",
+      "profilePic": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/500/113",
+      "caption": "Lovely day ..........",
+      "likes": 1,
+      "liked": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "postId": "p1",
+      "userId": "u2",
+      "text": "Awesome 🔥",
+      "createdAt": "2026-02-01T18:05:00Z"
+    },
+    {
+      "id": "c2",
+      "postId": "p2",
+      "userId": "u1",
+      "text": "Nice click 📷",
+      "createdAt": "2026-02-02T14:30:00Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "userId": "u1",
+      "imageUrl": "https://picsum.photos/300?random=11",
+      "createdAt": "2026-04-09T08:00:00Z",
+      "expiresAt": "2028-04-10T08:00:00Z",
+      "viewers": [
+        "u2"
+      ]
+    },
+    {
+      "id": "s2",
+      "userId": "u3",
+      "imageUrl": "https://picsum.photos/300?random=12",
+      "createdAt": "2026-04-09T08:00:00Z",
+      "expiresAt": "2028-04-10T08:00:00Z",
+      "viewers": [
+        "u2"
+      ]
+    },
+    {
+      "id": "s3",
+      "userId": "u2",
+      "imageUrl": "https://picsum.photos/300?random=17",
+      "createdAt": "2026-04-09T08:00:00Z",
+      "expiresAt": "2028-04-10T08:00:00Z",
+      "viewers": [
+        "u2"
+      ]
+    },
+    {
+      "id": "s4",
+      "userId": "u4",
+      "imageUrl": "https://picsum.photos/300?random=14",
+      "createdAt": "2026-04-09T09:00:00Z",
+      "expiresAt": "2028-04-10T09:00:00Z",
+      "viewers": []
+    }
+  ],
+  "followRequests": [
+    {
+      "id": "fr1",
+      "fromUserId": "u3",
+      "toUserId": "u1",
+      "status": "pending",
+      "createdAt": "2026-04-08T10:00:00Z"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "sug1",
+      "userId": "u1",
+      "suggestedUserId": "u3"
+    },
+    {
+      "id": "sug2",
+      "userId": "u2",
+      "suggestedUserId": "u3"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "u1",
+      "type": "like",
+      "fromUserId": "u2",
+      "postId": "p1",
+      "createdAt": "2026-02-01T18:05:00Z"
+    },
+    {
+      "id": "n2",
+      "userId": "u1",
+      "type": "comment",
+      "fromUserId": "u3",
+      "postId": "p1",
+      "createdAt": "2026-02-01T18:12:00Z"
+    },
+    {
+      "id": "n3",
+      "userId": "u2",
+      "type": "follow",
+      "fromUserId": "u1",
+      "createdAt": "2026-02-02T10:00:00Z"
+    }
+  ]
+}
